@@ -1,0 +1,7 @@
+{
+  "name": "repo-scout-marketplace",
+  "owner": {"name": "Mounir El Ouali"},
+  "plugins": [
+    {"name": "repo-scout", "source": "./", "description": "Trouver et comparer le meilleur repository GitHub pour un besoin précis.", "version": "1.0.0"}
+  ]
+}

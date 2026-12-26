@@ -1,0 +1,30 @@
+{
+  "weights": {"fonctionnel": 35, "preuves": 20, "compatibilite": 15, "maintenance": 15, "cout": 10, "communaute": 5},
+  "required_gates": ["licence", "os"],
+  "candidates": [
+    {
+      "name": "Exemple fictif A (pas un dépôt réel)",
+      "gates": {"licence": "pass", "os": "unknown"},
+      "criteria": {
+        "fonctionnel": {"score": 4, "evidence": ["Exemple pédagogique fictif de démonstration"]},
+        "preuves": {"score": null},
+        "compatibilite": {"score": null},
+        "maintenance": {"score": 3, "evidence": ["Exemple fictif d'historique"]},
+        "cout": {"score": null},
+        "communaute": {"score": 1, "evidence": ["Exemple fictif d'adoption"]}
+      }
+    },
+    {
+      "name": "Exemple fictif B (pas un dépôt réel)",
+      "gates": {"licence": "pass", "os": "pass"},
+      "criteria": {
+        "fonctionnel": {"score": 2, "evidence": ["Exemple fictif de couverture partielle"]},
+        "preuves": {"score": 3, "evidence": ["Exemple fictif de tests"]},
+        "compatibilite": {"score": 4, "evidence": ["Exemple fictif de compatibilité"]},
+        "maintenance": {"score": 5, "evidence": ["Exemple fictif d'historique"]},
+        "cout": {"score": null},
+        "communaute": {"score": 5, "evidence": ["Exemple fictif de popularité"]}
+      }
+    }
+  ]
+}

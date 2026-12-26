@@ -1,0 +1,343 @@
+{
+  "repositories": [
+    {
+      "repository": "chevgan/watchreel",
+      "url": "https://github.com/chevgan/watchreel",
+      "as_of_utc": "2026-12-26T10:44:12Z",
+      "created_at": "2026-12-06T09:26:25Z",
+      "updated_at_metadata": "2026-12-20T10:48:21Z",
+      "pushed_at": "2026-12-11T10:02:46Z",
+      "default_branch": "main",
+      "first_publication": null,
+      "first_publication_note": "GitHub created_at is not proof of public release; verify earliest public release separately",
+      "stars": 5,
+      "forks": 0,
+      "open_issues_including_possible_pr": 0,
+      "archived": false,
+      "disabled": false,
+      "private": false,
+      "language": "Python",
+      "license_spdx": "MIT",
+      "sources": {
+        "metadata": "https://api.github.com/repos/chevgan/watchreel",
+        "readme": "https://github.com/chevgan/watchreel"
+      },
+      "last_default_branch_commit": {
+        "sha": "06154275b1d4ce0dda8bfc7694ad4579a9a3e3c0",
+        "committer_date": "2026-12-11T09:58:43Z",
+        "url": "https://github.com/chevgan/watchreel/commit/06154275b1d4ce0dda8bfc7694ad4579a9a3e3c0"
+      },
+      "latest_stable_release": {
+        "tag": "v0.8.1",
+        "published_at": "2026-12-10T19:39:01Z",
+        "url": "https://github.com/chevgan/watchreel/releases/tag/v0.8.1"
+      },
+      "activity": {
+        "branch": "main",
+        "as_of_utc": "2026-12-26T10:44:12Z",
+        "date_field": "commit.committer.date",
+        "pages_read": 2,
+        "windows": {
+          "30": {
+            "commits": 171,
+            "active_days_utc": 6,
+            "complete": true,
+            "interpretation": "exact within returned default-branch history"
+          },
+          "90": {
+            "commits": 171,
+            "active_days_utc": 6,
+            "complete": true,
+            "interpretation": "exact within returned default-branch history"
+          }
+        },
+        "error": null,
+        "source": "https://github.com/chevgan/watchreel/commits/main/"
+      },
+      "recent_commit_inspection": {
+        "inspected": [
+          {
+            "sha": "06154275b1d4ce0dda8bfc7694ad4579a9a3e3c0",
+            "committer_date": "2026-12-11T09:58:43Z",
+            "url": "https://github.com/chevgan/watchreel/commit/06154275b1d4ce0dda8bfc7694ad4579a9a3e3c0",
+            "signal": "documentation_or_license_only",
+            "files_sample": [
+              "integrations/hermes/README.md"
+            ]
+          },
+          {
+            "sha": "ca953b473dc3db6e5e7d9090e8ac99ab5c62be51",
+            "committer_date": "2026-12-10T19:33:06Z",
+            "url": "https://github.com/chevgan/watchreel/commit/ca953b473dc3db6e5e7d9090e8ac99ab5c62be51",
+            "signal": "technical_candidate_review_files",
+            "files_sample": [
+              ".claude-plugin/plugin.json",
+              ".github/ISSUE_TEMPLATE/bug_report.yml",
+              "CHANGELOG.md",
+              "CITATION.cff",
+              "README.md",
+              "bench/README.md",
+              "docs/reference.md",
+              "gemini-extension.json",
+              "integrations/hermes/README.md",
+              "integrations/hermes/mcp.json",
+              "integrations/hermes/plugin.json",
+              "plugin.json"
+            ]
+          }
+        ],
+        "error": null,
+        "note": "Path-based heuristic; only inspected commits, not verified last technical update. Inspect actual diffs."
+      }
+    },
+    {
+      "repository": "vjanma/video-to-spec",
+      "url": "https://github.com/vjanma/video-to-spec",
+      "as_of_utc": "2026-12-26T10:44:12Z",
+      "created_at": "2026-07-21T07:07:16Z",
+      "updated_at_metadata": "2026-10-08T23:37:48Z",
+      "pushed_at": "2026-10-08T23:37:44Z",
+      "default_branch": "main",
+      "first_publication": null,
+      "first_publication_note": "GitHub created_at is not proof of public release; verify earliest public release separately",
+      "stars": 0,
+      "forks": 0,
+      "open_issues_including_possible_pr": 0,
+      "archived": false,
+      "disabled": false,
+      "private": false,
+      "language": "Shell",
+      "license_spdx": "Apache-2.0",
+      "sources": {
+        "metadata": "https://api.github.com/repos/vjanma/video-to-spec",
+        "readme": "https://github.com/vjanma/video-to-spec"
+      },
+      "last_default_branch_commit": {
+        "sha": "771ed181877ef6663c61eac0d3f2308b150132b7",
+        "committer_date": "2026-10-08T23:37:43Z",
+        "url": "https://github.com/vjanma/video-to-spec/commit/771ed181877ef6663c61eac0d3f2308b150132b7"
+      },
+      "latest_stable_release": null,
+      "activity": {
+        "branch": "main",
+        "as_of_utc": "2026-12-26T10:44:12Z",
+        "date_field": "commit.committer.date",
+        "pages_read": 1,
+        "windows": {
+          "30": {
+            "commits": 0,
+            "active_days_utc": 0,
+            "complete": true,
+            "interpretation": "exact within returned default-branch history"
+          },
+          "90": {
+            "commits": 3,
+            "active_days_utc": 2,
+            "complete": true,
+            "interpretation": "exact within returned default-branch history"
+          }
+        },
+        "error": null,
+        "source": "https://github.com/vjanma/video-to-spec/commits/main/"
+      },
+      "recent_commit_inspection": {
+        "inspected": [
+          {
+            "sha": "771ed181877ef6663c61eac0d3f2308b150132b7",
+            "committer_date": "2026-10-08T23:37:43Z",
+            "url": "https://github.com/vjanma/video-to-spec/commit/771ed181877ef6663c61eac0d3f2308b150132b7",
+            "signal": "technical_candidate_review_files",
+            "files_sample": [
+              ".claude-plugin/marketplace.json",
+              ".claude-plugin/plugin.json",
+              ".codex-plugin/plugin.json",
+              "CHANGELOG.md",
+              "skills/video-to-spec/scripts/process_video.sh",
+              "tests/test_download_hint.sh"
+            ]
+          },
+          {
+            "sha": "d5d22a574328f715020be10685c82474bb5b53a6",
+            "committer_date": "2026-10-07T23:47:24Z",
+            "url": "https://github.com/vjanma/video-to-spec/commit/d5d22a574328f715020be10685c82474bb5b53a6",
+            "signal": "technical_candidate_review_files",
+            "files_sample": [
+              ".claude-plugin/marketplace.json",
+              ".claude-plugin/plugin.json",
+              ".codex-plugin/plugin.json",
+              "CHANGELOG.md",
+              "README.md",
+              "examples/README.md",
+              "examples/agentic-venture-os/spec.md",
+              "examples/agentic-venture-os/ui-evidence.md",
+              "skills/video-to-spec/SKILL.md",
+              "skills/video-to-spec/scripts/process_video.sh",
+              "tests/test_download_hint.sh"
+            ]
+          }
+        ],
+        "error": null,
+        "note": "Path-based heuristic; only inspected commits, not verified last technical update. Inspect actual diffs."
+      },
+      "release_note": "Latest stable release not verified (may be absent or inaccessible): GitHub API 404: Request failed or resource unavailable"
+    },
+    {
+      "repository": "blairanderson/sopify",
+      "url": "https://github.com/blairanderson/sopify",
+      "as_of_utc": "2026-12-26T10:44:12Z",
+      "created_at": "2026-05-10T07:57:52Z",
+      "updated_at_metadata": "2026-11-27T06:20:22Z",
+      "pushed_at": "2026-07-13T19:50:44Z",
+      "default_branch": "main",
+      "first_publication": null,
+      "first_publication_note": "GitHub created_at is not proof of public release; verify earliest public release separately",
+      "stars": 1,
+      "forks": 0,
+      "open_issues_including_possible_pr": 0,
+      "archived": false,
+      "disabled": false,
+      "private": false,
+      "language": "Python",
+      "license_spdx": "MIT",
+      "sources": {
+        "metadata": "https://api.github.com/repos/blairanderson/sopify",
+        "readme": "https://github.com/blairanderson/sopify"
+      },
+      "last_default_branch_commit": {
+        "sha": "003d88391a960ee47f800de0c27a933d350a9e6f",
+        "committer_date": "2026-07-13T19:50:39Z",
+        "url": "https://github.com/blairanderson/sopify/commit/003d88391a960ee47f800de0c27a933d350a9e6f"
+      },
+      "latest_stable_release": null,
+      "activity": {
+        "branch": "main",
+        "as_of_utc": "2026-12-26T10:44:12Z",
+        "date_field": "commit.committer.date",
+        "pages_read": 1,
+        "windows": {
+          "30": {
+            "commits": 0,
+            "active_days_utc": 0,
+            "complete": true,
+            "interpretation": "exact within returned default-branch history"
+          },
+          "90": {
+            "commits": 0,
+            "active_days_utc": 0,
+            "complete": true,
+            "interpretation": "exact within returned default-branch history"
+          }
+        },
+        "error": null,
+        "source": "https://github.com/blairanderson/sopify/commits/main/"
+      },
+      "recent_commit_inspection": {
+        "inspected": [
+          {
+            "sha": "003d88391a960ee47f800de0c27a933d350a9e6f",
+            "committer_date": "2026-07-13T19:50:39Z",
+            "url": "https://github.com/blairanderson/sopify/commit/003d88391a960ee47f800de0c27a933d350a9e6f",
+            "signal": "documentation_or_license_only",
+            "files_sample": [
+              "LICENSE"
+            ]
+          },
+          {
+            "sha": "37f374e07e62a8ab76bf831fcef3ec4462fd9b1c",
+            "committer_date": "2026-05-11T16:44:24Z",
+            "url": "https://github.com/blairanderson/sopify/commit/37f374e07e62a8ab76bf831fcef3ec4462fd9b1c",
+            "signal": "documentation_or_license_only",
+            "files_sample": [
+              "README.md"
+            ]
+          }
+        ],
+        "error": null,
+        "note": "Path-based heuristic; only inspected commits, not verified last technical update. Inspect actual diffs."
+      },
+      "release_note": "Latest stable release not verified (may be absent or inaccessible): GitHub API 404: Request failed or resource unavailable"
+    },
+    {
+      "repository": "JuneYaooo/rea-video",
+      "url": "https://github.com/JuneYaooo/rea-video",
+      "as_of_utc": "2026-12-26T10:44:12Z",
+      "created_at": "2026-10-29T16:15:01Z",
+      "updated_at_metadata": "2026-12-26T10:31:24Z",
+      "pushed_at": "2026-12-25T13:13:32Z",
+      "default_branch": "main",
+      "first_publication": null,
+      "first_publication_note": "GitHub created_at is not proof of public release; verify earliest public release separately",
+      "stars": 21952,
+      "forks": 3067,
+      "open_issues_including_possible_pr": 10,
+      "archived": false,
+      "disabled": false,
+      "private": false,
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "sources": {
+        "metadata": "https://api.github.com/repos/JuneYaooo/rea-video",
+        "readme": "https://github.com/JuneYaooo/rea-video"
+      },
+      "last_default_branch_commit": {
+        "sha": "4a71890a2bf7bcb446997f25d1e86001f626aa46",
+        "committer_date": "2026-12-25T13:13:30Z",
+        "url": "https://github.com/JuneYaooo/rea-video/commit/4a71890a2bf7bcb446997f25d1e86001f626aa46"
+      },
+      "latest_stable_release": {
+        "tag": "v0.1.0",
+        "published_at": "2026-11-11T17:48:35Z",
+        "url": "https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0"
+      },
+      "activity": {
+        "branch": "main",
+        "as_of_utc": "2026-12-26T10:44:12Z",
+        "date_field": "commit.committer.date",
+        "pages_read": 3,
+        "windows": {
+          "30": {
+            "commits": 98,
+            "active_days_utc": 19,
+            "complete": false,
+            "interpretation": "lower bound or unavailable"
+          },
+          "90": {
+            "commits": 300,
+            "active_days_utc": 41,
+            "complete": false,
+            "interpretation": "lower bound or unavailable"
+          }
+        },
+        "error": null,
+        "source": "https://github.com/JuneYaooo/rea-video/commits/main/"
+      },
+      "recent_commit_inspection": {
+        "inspected": [
+          {
+            "sha": "4a71890a2bf7bcb446997f25d1e86001f626aa46",
+            "committer_date": "2026-12-25T13:13:30Z",
+            "url": "https://github.com/JuneYaooo/rea-video/commit/4a71890a2bf7bcb446997f25d1e86001f626aa46",
+            "signal": "technical_candidate_review_files",
+            "files_sample": [
+              "rea_video/codex.py",
+              "rea_video/pipeline.py"
+            ]
+          },
+          {
+            "sha": "f5226aeb83968d03dc2f6a557e119accb34c44e9",
+            "committer_date": "2026-12-24T03:30:18Z",
+            "url": "https://github.com/JuneYaooo/rea-video/commit/f5226aeb83968d03dc2f6a557e119accb34c44e9",
+            "signal": "technical_candidate_review_files",
+            "files_sample": [
+              "rea_video/generation.py"
+            ]
+          }
+        ],
+        "error": null,
+        "note": "Path-based heuristic; only inspected commits, not verified last technical update. Inspect actual diffs."
+      }
+    }
+  ],
+  "as_of_utc": "2026-12-26T10:44:12Z",
+  "api_requests": 27
+}

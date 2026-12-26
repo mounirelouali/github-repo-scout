@@ -1,0 +1,8 @@
+{
+  "name": "repo-scout",
+  "description": "Recherche et évaluation indépendante de dépôts GitHub pour toute demande naturelle, avec preuves, activité, coût et benchmark.",
+  "version": "1.0.0",
+  "author": {"name": "Mounir El Ouali"},
+  "homepage": "https://github.com/mounirelouali/github-repo-scout",
+  "repository": "https://github.com/mounirelouali/github-repo-scout"
+}
