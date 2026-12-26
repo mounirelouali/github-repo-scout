@@ -47,6 +47,10 @@ Critères bloquants définis à part. Les pondérations sont des choix méthodol
 
 Ce dépôt est privé : l'agent ou la CLI doit être autorisé à le lire.
 
+### ChatGPT
+
+[Ouvrir Repo Scout dans ChatGPT](https://chatgpt.com/plugins/plugins_6b2f9b8be23481918c4466c6e1ca908a) (plugin privé personnel). Sélectionner le plugin puis décrire le besoin en langage naturel. Le manifeste portable `plugin.json` et le manifeste de compatibilité `.codex-plugin/plugin.json` accompagnent le skill sur GitHub.
+
 ### Claude Code — VS Code ou terminal
 
 Dans une session Claude Code :
@@ -64,7 +68,7 @@ Redémarrer la session si le skill n'apparaît pas. Puis :
 
 Ou simplement demander en langage naturel de rechercher, comparer et recommander un dépôt en utilisant Repo Scout.
 
-Si l'accès au marketplace privé échoue, cloner le dépôt avec un compte GitHub autorisé et copier le dossier entier `skills/repo-scout` dans `.claude/skills/repo-scout` (projet) ou `~/.claude/skills/repo-scout` (utilisateur). Ne copier pas seulement le Markdown: les références et scripts font partie du skill.
+Si l'accès au marketplace privé échoue, cloner le dépôt avec un compte GitHub autorisé et copier le dossier entier `skills/repo-scout` dans `.claude/skills/repo-scout` (projet) ou `~/.claude/skills/repo-scout` (utilisateur). Ne copie pas seulement le Markdown: les références et scripts font partie du skill.
 
 ### Codex, OpenCode, autres agents
 

@@ -1,0 +1,33 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Trouve le meilleur dépôt GitHub pour mon besoin, en comparant la pertinence et les preuves.",
+      "Compare ces repositories en vérifiant les dates, les mises à jour, les étoiles et les coûts.",
+      "Recommande une solution compatible avec mon environnement et donne un test de validation."
+    ],
+    "developerName": "Mounir El Ouali",
+    "displayName": "Repo Scout",
+    "longDescription": "Transforme une demande naturelle en comparaison de dépôts GitHub fondée sur le besoin, le code, les preuves, la maintenance, la licence, la compatibilité et le coût. Donne un verdict nuancé et un protocole de test. Utilise les capacités GitHub/web disponibles sans inventer de statistiques.",
+    "shortDescription": "Trouver le bon dépôt GitHub"
+  },
+  "name": "repo-scout",
+  "version": "1.0.0",
+  "description": "Recherche, audit factuel et recommandation indépendante de repositories GitHub pour toute demande légitime en langage naturel.",
+  "author": {
+    "name": "Mounir El Ouali"
+  },
+  "keywords": [
+    "github",
+    "recherche",
+    "benchmark",
+    "analyse",
+    "developer-tools"
+  ],
+  "homepage": "https://github.com/mounirelouali/github-repo-scout",
+  "repository": "https://github.com/mounirelouali/github-repo-scout",
+  "skills": "./skills"
+}
